@@ -1,0 +1,6 @@
+{
+  "name": "FormCheck AI",
+  "description": "An on-device workout posture and form coach that analyzes squats using live camera frames and local AI pose-detection rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

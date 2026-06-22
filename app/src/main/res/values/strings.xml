@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FormCheck AI</string>
+    <string name="camera_init_failed_title">Camera Initialisation Failed</string>
+    <string name="camera_init_failed_desc">We could not access your camera. This may be due to denied permissions or hardware sharing. Please verify app permissions and try again.</string>
+    <string name="camera_retry_button">Try Again</string>
+    <string name="prep_countdown_title">POSITION YOURSELF</string>
+    <string name="prep_countdown_desc">Align your entire body within the screen frame before the assessment begins.</string>
+</resources>
